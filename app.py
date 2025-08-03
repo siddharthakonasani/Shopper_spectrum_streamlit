@@ -5,7 +5,7 @@ import joblib
 # Load saved models and data
 scaler = joblib.load('scaler.pkl')
 kmeans = joblib.load('kmeans.pkl')
-product_similarity_df = pd.read_pickle('product_similarity_df.pkl')
+product_similarity_df = pd.read_pickle('x_small_product_similarity_df.pkl')
 
 st.set_page_config(page_title="Shopper Spectrum", layout="centered")
 
@@ -42,3 +42,4 @@ if st.button("Show Recommendations"):
 
 st.markdown("---")
 st.caption("Shopper Spectrum Demo | Developed by Siddhartha Ram Konasani")
+
